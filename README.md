@@ -15,6 +15,10 @@ Technical professional with a PhD in Mathematics, [10 years in academic research
 
 *2026*
 
+- Built and deployed an agentic red-teaming system that probes AI agents for indirect prompt-injection vulnerabilities.
+- Led attack generation and tool-response poisoning; defined evaluation metrics and improved attack scoring.
+- Gave a talk and ran a hands-on workshop on agentic red teaming at [Swiss AI Safety Days 2026](https://swissaisafetydays.ch/).
+
 ### 🚀 Research Fellow @ [SPAR](https://sparai.org/) <img src="https://raw.githubusercontent.com/abrahamcalf/programming-languages-logos/master/src/python/python.svg" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/8bb13198-81d1-4379-86d8-fc8219e14a00" height="16" class="image is-16x16 is-inline-block" />
 
 *2025*
@@ -38,7 +42,7 @@ Palisade Research is a non-profit dedicated to increasing policymakers' awarenes
 ### 🚀 Founder, CTO @ [OkGPT](https://t.me/ok_gpt_bot) <img src="https://raw.githubusercontent.com/abrahamcalf/programming-languages-logos/master/src/python/python.svg" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/f9982f62-addc-4de4-8953-167a853c92c3" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/8bb13198-81d1-4379-86d8-fc8219e14a00" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/263f9e19-8f1c-42d9-8c31-446a52a8b122" height="16" class="image is-16x16 is-inline-block" /> 
 
 *2023 - 2024*
-- Created [OkGPT](https://t.me/ok_gpt_bot), an AI personal assistant platform. It allows users to interact with the most advanced AI through voice and text while offering additional productivity features and integrations, a year before ChatGPT introduced similar features.
+- Created [OkGPT](https://t.me/ok_gpt_bot), an AI personal assistant platform. It allows users to interact with the most advanced AI through voice and text while offering additional productivity features and integrations, a year before ChatGPT introduced similar features. Reached 9,000 users.
 - Optimized the code to parallelize user queries' processing to increase the bot performance by magnitude.
 - Integrated multiple APIs, including Telegram, OpenAI, Cohere, Anthropic, Google, Redis, Amplitude, Datadog, and more.
 
@@ -49,6 +53,19 @@ Palisade Research is a non-profit dedicated to increasing policymakers' awarenes
 - Created a data pipeline to prepare model training data from open source code repositories on GitHub.
 - Architected a test suite for classification models, including validation datasets and testing procedures.
 - Deployed the classification models to production and containerized microservices in AWS cloud.
+
+### 🚀 Senior Machine Learning Engineer @ Blockchain Security Company (via [Toptal](https://www.toptal.com/resume/denis-volk/BDnARp/worlds-top-talent)) <img src="https://raw.githubusercontent.com/abrahamcalf/programming-languages-logos/master/src/python/python.svg" height="16" class="image is-16x16 is-inline-block" />
+
+*2023*
+- Built an ML model that detects malicious smart contracts before they cause harm.
+- Created a visualization tool for auditing the model's decisions.
+- Deployed the model as an AWS Lambda function.
+
+### 🚀 AI Engineer @ Generative Tech Startup (via [Toptal](https://www.toptal.com/resume/denis-volk/BDnARp/worlds-top-talent)) <img src="https://raw.githubusercontent.com/abrahamcalf/programming-languages-logos/master/src/python/python.svg" height="16" class="image is-16x16 is-inline-block" />
+
+*2023*
+- Built an MVP that answers natural-language questions over enterprise databases with a plot or a small table.
+- Engineered prompts for SQL generation and built an automatic annotator for database columns.
 
 ### 🚀 Senior Data Scientist and Data Engineer @ Israel-based HR Tech Startup (via [Toptal](https://www.toptal.com/resume/denis-volk/BDnARp/worlds-top-talent)) <img src="https://raw.githubusercontent.com/abrahamcalf/programming-languages-logos/master/src/python/python.svg" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/2b153094-9ec3-424c-aaf4-70dabaf6a313" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/aaeef33e-559f-4024-8920-46954c8ec927" height="16" class="image is-16x16 is-inline-block" />
 *2021 - 2022*
