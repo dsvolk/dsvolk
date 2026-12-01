@@ -161,7 +161,5 @@ Palisade Research is a non-profit dedicated to increasing policymakers' awarenes
 ## 💰 My grants
 - ERC Advanced Investigator Grant MALADY 246953 [European Union]
 - “Young SISSA Scientists” **(Principal Investigator)** [Italy]
-- RFBR/CNRS 10-01-93115 [Russia-France]
 - PRIN [Italy]
-- RFBR/CNRS 05-01-02801-CNRS_a [Russia-France]
 - CRDF RM1-2358 [USA]
