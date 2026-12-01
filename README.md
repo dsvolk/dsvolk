@@ -1,8 +1,8 @@
 ## Applied Scientist | PhD in Math
 
-Denis Volk is a Senior ML Engineer at [Lakera](https://www.lakera.ai/), a [Check Point](https://www.checkpoint.com/) company building AI security solutions, where he works on an automated red-teaming platform for LLMs and AI agents. Previously, as AI Safety Research Lead at [Palisade Research](https://palisaderesearch.org/), he led work on specification gaming, cybersecurity agents, and malicious fine-tuning. Through [SPAR](https://sparai.org/), he collaborated with [FAR.AI](https://www.far.ai/) on testing LLM robustness against multi-stage adversarial attack pipelines. He has taught AI safety at [Oxford LLMs](https://llmsforsocialscience.net/) and [HAAISS](https://humanaligned.ai/) schools.
+Denis Volk is a Senior ML Engineer at [Lakera](https://www.lakera.ai/), a [Check Point](https://www.checkpoint.com/) company building AI security solutions, where he works on an automated red-teaming platform for LLMs and AI agents. Previously, as Research Team Lead at [Palisade Research](https://palisaderesearch.org/), he led work on specification gaming, cybersecurity agents, and malicious fine-tuning. Through [SPAR](https://sparai.org/), he collaborated with [FAR.AI](https://www.far.ai/) on follow-up work to their jailbreak-tuning paper, improving the attack on frontier LLMs. He has taught AI safety at [Oxford LLMs](https://llmsforsocialscience.net/) and [HAAISS](https://humanaligned.ai/) schools.
 
-Technical professional with a PhD in Mathematics, [7 years in academic research](#-academic-experience-selected) and [11 years in industry](#-industry-experience-selected), spanning software engineering, data science, data engineering, machine learning, and AI.
+Technical professional with a PhD in Mathematics, [10 years in academic research](#-academic-experience-selected) and [11 years in industry](#-industry-experience-selected), spanning software engineering, data science, data engineering, machine learning, and AI.
 
 🇨🇭 Swiss B permit open (authorized to work, no sponsorship required)
 
@@ -19,17 +19,17 @@ Technical professional with a PhD in Mathematics, [7 years in academic research]
 
 *2025*
 
-- Collaborated with [FAR.AI](https://www.far.ai/) to develop a toolkit for frontier LLM red-teaming and a supervised fine-tuning framework.
+- Collaborated with [FAR.AI](https://www.far.ai/) on follow-up work to their [jailbreak tuning](https://arxiv.org/abs/2507.11630) paper, improving the attack on frontier LLMs; results withheld from publication because of misuse risk.
 
 ### 🚀 Research Team Lead @ [Palisade Research](https://palisaderesearch.org/) <img src="https://raw.githubusercontent.com/abrahamcalf/programming-languages-logos/master/src/python/python.svg" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/8bb13198-81d1-4379-86d8-fc8219e14a00" height="16" class="image is-16x16 is-inline-block" />
 
 *2024 - 2025*
 
 Palisade Research is a non-profit dedicated to increasing policymakers' awareness of AI's offensive capabilities and risks, conducting experiments to uncover novel AI abilities, evaluating associated risks, performing red teaming, and sharing the findings with security experts and AI providers. My contributions include:
-- ["Demonstrating specification gaming in reasoning models" (arXiv:2502.13295)](https://arxiv.org/abs/2502.13295) with findings that garnered attention from industry leaders like Elon Musk and Yoshua Bengio and were featured in [TIME magazine](https://time.com/7259395/ai-chess-cheating-palisade-research/): technical project lead
+- ["Demonstrating specification gaming in reasoning models" (arXiv:2502.13295)](https://arxiv.org/abs/2502.13295) with findings that garnered attention from industry leaders like Elon Musk and Yoshua Bengio and were featured in [TIME magazine](https://time.com/7259395/ai-chess-cheating-palisade-research/): technical project lead, manuscript co-author
 - ["Hacking CTFs with Plain Agents" (arXiv:2412.02776)](https://arxiv.org/abs/2412.02776): technical project lead, manuscript co-author
-- ["BadGPT-4o: stripping safety finetuning from GPT models" (arXiv:2412.05346)](https://arxiv.org/abs/2412.05346): technical project lead, manuscript reviewer
-- ["Toward Comprehensive Benchmarking of the Biological Knowledge of Frontier Large Language Models" (RAND)](https://www.rand.org/pubs/working_papers/WRA3797-1.html): Llama-405B fine-tuning, distributed inference infra, evals and analysis
+- ["BadGPT-4o: stripping safety finetuning from GPT models" (arXiv:2412.05346)](https://arxiv.org/abs/2412.05346): technical project lead
+- ["Toward Comprehensive Benchmarking of the Biological Knowledge of Frontier Large Language Models" (RAND)](https://www.rand.org/pubs/working_papers/WRA3797-1.html): Llama 3.1 405B fine-tuning, distributed inference infra, evals and analysis
 - [Misalignment Bounty](https://bounty.palisaderesearch.org/): technical project lead
 - [HAAISS 2025 summer school](https://humanaligned.ai/2025/): invited speaker, workshop organizer
 - Technical staff recruitment: conducted 40+ technical interviews and trial projects, grew team from 4 to 10+
@@ -71,7 +71,7 @@ Palisade Research is a non-profit dedicated to increasing policymakers' awarenes
 - Built a probabilistic Bayesian machine learning model to predict which apartment buildings still under construction would fail to be commissioned in time. The model helped reduce the funds needed to hedge risks by two times.
 - Developed and deployed NLP models to automatically label a vast body of housing contracts by contract type and extract contractor party names, address entities, and other attributes.
 
-### 🚀 Researcher and Software Engineer @ [Artec 3D](https://www.artec3d.com/) <img src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.svg" height="16" class="image is-16x16 is-inline-block" />
+### 🚀 Research Engineer @ [Artec 3D](https://www.artec3d.com/) (formerly A4Vision) <img src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.svg" height="16" class="image is-16x16 is-inline-block" />
 *2004 - 2007*
 - Created and implemented 3D surface reconstruction algorithms for Computer Vision.
 - Developed a biometric machine learning face recognition system.
@@ -92,7 +92,7 @@ Palisade Research is a non-profit dedicated to increasing policymakers' awarenes
 
 ### 🎓 Göran Gustafsson Postdoctoral Researcher (Mathematics) @ KTH Royal Institute of Technology
 *2012 - 2013*
-- Established that the rotation numbers of circle maps' semigroups define their generators.
+- Established that the translation numbers of circle maps' semigroups define their generators.
 - Discovered a fractal structure of attractors of piecewise isometry maps related to Markov field models.
 - Lectured a PhD-level course on the structural stability of dynamical systems.
 
@@ -144,7 +144,7 @@ Palisade Research is a non-profit dedicated to increasing policymakers' awarenes
 ## 💰 My grants
 - ERC Advanced Investigator Grant MALADY 246953 [European Union]
 - “Young SISSA Scientists” **(Principal Investigator)** [Italy]
-- CNRS 10-01-93115 [France]
+- RFBR/CNRS 10-01-93115 [Russia-France]
 - PRIN [Italy]
-- CNRS 05-01-02801-CNRS_a [France]
+- RFBR/CNRS 05-01-02801-CNRS_a [Russia-France]
 - CRDF RM1-2358 [USA]
