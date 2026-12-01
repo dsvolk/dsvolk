@@ -1,4 +1,4 @@
-## Applied Scientist | PhD in Math
+## AI Security & Applied Science | PhD in Math
 
 Denis Volk is a Senior ML Engineer at [Lakera](https://www.lakera.ai/), a [Check Point](https://www.checkpoint.com/) company building AI security solutions, where he works on an automated red-teaming platform for LLMs and AI agents. Previously, as Research Team Lead at [Palisade Research](https://palisaderesearch.org/), he led work on specification gaming, cybersecurity agents, and malicious fine-tuning. Through [SPAR](https://sparai.org/), he collaborated with [FAR.AI](https://www.far.ai/) on follow-up work to their jailbreak-tuning paper, improving the attack on frontier LLMs. He has taught AI safety at [Oxford LLMs](https://llmsforsocialscience.net/) and [HAAISS](https://humanaligned.ai/) schools.
 
