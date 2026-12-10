@@ -24,6 +24,7 @@ Technical professional with a PhD in Mathematics, [10 years in academic research
 *2025*
 
 - Collaborated with [FAR.AI](https://www.far.ai/) on follow-up work to their [jailbreak tuning](https://arxiv.org/abs/2507.11630) paper, improving the attack on frontier LLMs; results withheld from publication because of misuse risk.
+- Lectured on AI safety at the [2025 Oxford LLMs Summer School](https://llmsforsocialscience.net/), Nuffield College, University of Oxford.
 
 ### 🚀 Research Team Lead @ [Palisade Research](https://palisaderesearch.org/) <img src="https://raw.githubusercontent.com/abrahamcalf/programming-languages-logos/master/src/python/python.svg" height="16" class="image is-16x16 is-inline-block" /> <img src="https://github.com/dsvolk/dsvolk/assets/3715652/8bb13198-81d1-4379-86d8-fc8219e14a00" height="16" class="image is-16x16 is-inline-block" />
 
